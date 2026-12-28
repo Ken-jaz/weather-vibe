@@ -3,7 +3,7 @@
 Project iseng 2 hari untuk eksplorasi **state-driven UI** di frontend.
 
 ## Ide
-Data cuaca eksternal (Open-Meteo) dipetakan ke design token — warna, emoji, dan saran aktivitas — sehingga seluruh UI berubah mood berdasarkan kondisi cuaca.
+Data cuaca eksternal (Open-Meteo) dipetakan ke design token, warna, emoji, dan saran aktivitas, sehingga seluruh UI berubah mood berdasarkan kondisi cuaca.
 
 ## Yang saya eksplor
 - Async data fetching + loading/error state
@@ -12,7 +12,7 @@ Data cuaca eksternal (Open-Meteo) dipetakan ke design token — warna, emoji, da
 - Aksesibilitas dasar (label, kontras)
 
 ## Trade-off & yang belum selesai
-- Belum ada caching — fetch ulang tiap ganti kota
+- Belum ada caching, fetch ulang tiap ganti kota
 - Belum ada geolocation otomatis
 - Animasi transisi masih CSS murni; mau coba Framer Motion
 - Belum ada unit test
