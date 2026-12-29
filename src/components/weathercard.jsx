@@ -15,12 +15,12 @@ export default function WeatherCard({ data, theme }) {
       </div>
 
       <div className="grid grid-cols-2 gap-4 mt-6 text-sm text-slate-600">
-        <div>💨 Angin {data.wind} km/j</div>
-        <div>💧 Kelembapan {data.humidity}%</div>
+        <div>💨 Wind {data.wind} km/h</div>
+        <div>💧 Humidity {data.humidity}%</div>
       </div>
 
       <div className="mt-6 p-4 rounded-xl bg-white/50 text-slate-700 text-sm">
-        <span className="font-semibold">Saran aktivitas:</span> {theme.activity}
+        <span className="font-semibold">Activities Recommend:</span> {theme.activity}
       </div>
     </div>
   )

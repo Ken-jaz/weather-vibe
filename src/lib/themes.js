@@ -1,65 +1,65 @@
 export function getTheme(code) {
   if (code === 0 || code === 1) return {
     key: 'clear',
-    label: 'Cerah',
+    label: 'Clear',
     bg: 'from-amber-100 via-orange-50 to-sky-100',
     accent: 'text-amber-700',
     card: 'bg-white/70',
     emoji: '☀️',
-    activity: 'Jalan kaki sore atau cari es kopi. Vitamin D gratis hari ini.',
+    activity: 'Afternoon walk or iced coffee run. Free vitamin D today.',
   }
   if (code === 2 || code === 3) return {
     key: 'cloudy',
-    label: 'Berawan',
+    label: 'Cloudy',
     bg: 'from-slate-100 via-slate-50 to-blue-100',
     accent: 'text-slate-700',
     card: 'bg-white/70',
     emoji: '⛅',
-    activity: 'Cocok buat baca buku di kafe atau kerja di luar ruangan.',
+    activity: 'Perfect for café reading or outdoor work.',
   }
   if (code === 45 || code === 48) return {
     key: 'fog',
-    label: 'Berkabut',
+    label: 'Foggy',
     bg: 'from-gray-200 via-gray-100 to-slate-100',
     accent: 'text-gray-700',
     card: 'bg-white/60',
     emoji: '🌫️',
-    activity: 'Hati-hati berkendara. Mungkin waktu yang pas buat refleksi.',
+    activity: 'Drive safe. Might be just the right time to reflect.',
   }
   if ((code >= 51 && code <= 67) || (code >= 80 && code <= 82)) return {
     key: 'rain',
-    label: 'Hujan',
+    label: 'Rain',
     bg: 'from-blue-200 via-slate-200 to-indigo-100',
     accent: 'text-blue-800',
     card: 'bg-white/60',
     emoji: '🌧️',
-    activity: 'Waktunya playlist lo-fi dan kerja fokus di dalam.',
+    activity: 'Time for lo-fi playlists and deep-focus work indoors.',
   }
   if ((code >= 71 && code <= 77) || code === 85 || code === 86) return {
     key: 'snow',
-    label: 'Salju',
+    label: 'Snow',
     bg: 'from-sky-100 via-white to-blue-50',
     accent: 'text-sky-800',
     card: 'bg-white/80',
     emoji: '❄️',
-    activity: 'Jaket tebal. Kopi panas wajib.',
+    activity: 'Thick jacket. Hot coffee is a must.',
   }
   if (code >= 95) return {
     key: 'storm',
-    label: 'Badai',
+    label: 'Stormy',
     bg: 'from-indigo-300 via-purple-200 to-slate-300',
     accent: 'text-indigo-900',
     card: 'bg-white/50',
     emoji: '⛈️',
-    activity: 'Tetap di dalam. Jangan pegang barang logam.',
+    activity: 'Stay inside. Do not touch metal objects.',
   }
   return {
     key: 'unknown',
-    label: 'Tidak diketahui',
+    label: 'Unknown',
     bg: 'from-slate-100 to-slate-200',
     accent: 'text-slate-700',
     card: 'bg-white/70',
     emoji: '🌡️',
-    activity: 'Cuaca aneh. Apa pun bisa terjadi.',
+    activity: 'Weird weather. Anything can happen.',
   }
 }

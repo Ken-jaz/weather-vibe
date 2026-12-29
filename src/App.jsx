@@ -6,7 +6,7 @@ import WeatherCard from './components/weathercard'
 
 export default function App() {
   const [city, setCity] = useState('')
-  const [state, setState] = useState('idle') // idle | loading | error | success
+  const [state, setState] = useState('idle') 
   const [data, setData] = useState(null)
   const [error, setError] = useState('')
   const DEFAULT_CITY = 'Kuala Lumpur'
@@ -45,13 +45,13 @@ export default function App() {
         Weather Vibe
       </h1>
       <p className="text-slate-600 mb-8 text-sm">
-        Cuaca hari ini, tapi versi mood-nya.
+        Today weather but with the mood.
       </p>
 
       <SearchBar value={city} onChange={setCity} onSubmit={handleSearch} />
 
       {state === 'loading' && (
-        <div className="mt-12 text-slate-500 animate-pulse">Mengambil cuaca...</div>
+        <div className="mt-12 text-slate-500 animate-pulse">Observing the weather...</div>
       )}
 
       {state === 'error' && (
@@ -65,7 +65,7 @@ export default function App() {
       )}
 
       <footer className="mt-auto pt-8 text-xs text-slate-400">
-        Project iseng • Open-Meteo API
+        Small Project • Open-Meteo API
       </footer>
     </div>
   )

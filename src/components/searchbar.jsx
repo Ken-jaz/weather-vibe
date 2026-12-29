@@ -4,8 +4,8 @@ export default function SearchBar({ value, onChange, onSubmit }) {
       <input
         value={value}
         onChange={(e) => onChange(e.target.value)}
-        placeholder="Cari kota... "
-        aria-label="Nama kota"
+        placeholder="Search CIty... "
+        aria-label="City Name"
         className="flex-1 px-4 py-2 rounded-lg border border-slate-300 bg-white/80 focus:outline-none focus:ring-2 focus:ring-slate-400"
       />
       <button
